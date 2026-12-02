@@ -54,7 +54,8 @@ ai-document-assistant/
 ├── main.py
 ├── evaluate_retrieval.py
 ├── requirements.txt
-└──  .env.example
+├── .env.example
+└── README.md
 ```
 
 ## Installation
