@@ -14,7 +14,6 @@ The application retrieves relevant information from uploaded documents and uses 
 - AI-powered question answering with Google Gemini
 - Page-based source references
 - Interactive chat interface
-- Multiple document support during an active server session
 
 ## Tech Stack
 
@@ -55,8 +54,7 @@ ai-document-assistant/
 ├── main.py
 ├── evaluate_retrieval.py
 ├── requirements.txt
-├── .env.example
-└── README.md
+└──  .env.example
 ```
 
 ## Installation
